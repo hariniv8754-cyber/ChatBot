@@ -1,0 +1,26 @@
+[
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! I am StudyBot."
+    },
+    {
+        "role": "user",
+        "content": "thanks"
+    },
+    {
+        "role": "assistant",
+        "content": "Sorry, I don't understand that."
+    },
+    {
+        "role": "user",
+        "content": "bye"
+    },
+    {
+        "role": "assistant",
+        "content": "Goodbye! Have a nice day."
+    }
+]
